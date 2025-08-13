@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cifrador César</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="animate__animated animate__fadeInDown">Cifrador César</h1>
+        
+        <div class="card animate__animated animate__fadeIn">
+            <div class="input-section">
+                <label for="texto">Texto:</label>
+                <textarea id="texto" placeholder="Ingresa el texto a cifrar/descifrar"></textarea>
+            </div>
+            
+            <div class="options-section">
+                <div class="desplazamiento-section">
+                    <label for="desplazamiento">Desplazamiento:</label>
+                    <input type="number" id="desplazamiento" min="1" max="25" value="3">
+                    <div class="slider-container">
+                        <input type="range" id="desplazamiento-slider" min="1" max="25" value="3">
+                        <span id="desplazamiento-valor">3</span>
+                    </div>
+                </div>
+                
+                <div class="action-section">
+                    <button id="cifrar" class="animate__animated">Cifrar</button>
+                    <button id="descifrar" class="animate__animated">Descifrar</button>
+                </div>
+            </div>
+            
+            <div class="result-section">
+                <label for="resultado">Resultado:</label>
+                <textarea id="resultado" readonly></textarea>
+                <button id="copiar" class="animate__animated">Copiar</button>
+            </div>
+        </div>
+        
+        <div class="info-card animate__animated animate__fadeIn">
+            <h2>¿Qué es el cifrado César?</h2>
+            <p>El cifrado César es una de las técnicas de cifrado más simples y conocidas. Consiste en reemplazar cada letra del texto original por otra que se encuentra un número fijo de posiciones más adelante en el alfabeto.</p>
+            <p>Por ejemplo, con un desplazamiento de 3, la A se convierte en D, la B en E, y así sucesivamente.</p>
+        </div>
+    </div>
+    
+    <footer class="animate__animated animate__fadeInUp">
+        <p>Desarrollado con ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
